@@ -1,0 +1,43 @@
+{
+    "name": "ipdatainfo/sdk",
+    "description": "Official PHP client for the ipdata.info IP geolocation, ASN, and threat-intelligence API",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://ipdata.info",
+    "keywords": [
+        "ip-geolocation",
+        "ip-api",
+        "geoip",
+        "ip-lookup",
+        "threat-intelligence",
+        "ipdata"
+    ],
+    "authors": [
+        {
+            "name": "ipdata.info",
+            "homepage": "https://ipdata.info"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "IPDataInfo\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "IPDataInfo\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable"
+}
